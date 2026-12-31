@@ -1,4 +1,9 @@
-# SO-101 本机 VLA 尝试（SmolVLA）
+# SO-101 本机 SmolVLA 推理（Windows / CPU 可跑）
+
+> 想先让机械臂动起来？看根目录 [README.md](../README.md)（英文）或 [README_zh.md](../README_zh.md)（中文），基础控制只需要 `pyserial`。
+> 本目录是进阶模块：在 Windows 本机离线加载 SmolVLA-450M，把视觉 + 语言指令变成 6 轴动作块，并经过限位/限速闸门安全地发给真机。
+
+先跑 `--execute 0`（只推理、不下发动作），看到动作目标合理后再小步执行；急停始终用根目录的 `stop.bat`。
 
 ## 1. 本机环境
 - GPU：NVIDIA GeForce RTX 5060 Laptop，8 GB 显存（CUDA 13.3 驱动）

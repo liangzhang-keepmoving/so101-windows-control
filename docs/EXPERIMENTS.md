@@ -1,5 +1,7 @@
 # 实验记录：SO-101 真机启动、轨迹、急停、夹取与本机 VLA
 
+> English summary: full lab log of real-hardware verification, trajectories, emergency stop, vision grasp attempts, and local SmolVLA inference — including failures, root causes and fixes. Section 5 documents the gripper overload recovery (`0x20`).
+
 日期：2026-12-31。本文按时间顺序记录每次实际执行、观测结果、故障与修复，便于复现与排查。
 
 ---
