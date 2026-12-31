@@ -1,0 +1,72 @@
+{
+  "name": "随机轨迹 seed=20261231 (8 点, 安全区内大幅运动)",
+  "seed": 20261231,
+  "relative": false,
+  "segment_time_s": 1.6,
+  "waypoints": [
+    {
+      "shoulder_pan": 2292,
+      "shoulder_lift": 1698,
+      "elbow_flex": 2629,
+      "wrist_flex": 2418,
+      "wrist_roll": 850,
+      "gripper": 2830
+    },
+    {
+      "shoulder_pan": 2234,
+      "shoulder_lift": 1401,
+      "elbow_flex": 2179,
+      "wrist_flex": 2412,
+      "wrist_roll": 1144,
+      "gripper": 2380
+    },
+    {
+      "shoulder_pan": 1972,
+      "shoulder_lift": 1851,
+      "elbow_flex": 2158,
+      "wrist_flex": 2507,
+      "wrist_roll": 1594,
+      "gripper": 2036
+    },
+    {
+      "shoulder_pan": 1813,
+      "shoulder_lift": 2301,
+      "elbow_flex": 2421,
+      "wrist_flex": 2447,
+      "wrist_roll": 1195,
+      "gripper": 2431
+    },
+    {
+      "shoulder_pan": 2010,
+      "shoulder_lift": 1851,
+      "elbow_flex": 1971,
+      "wrist_flex": 1997,
+      "wrist_roll": 1645,
+      "gripper": 2457
+    },
+    {
+      "shoulder_pan": 1920,
+      "shoulder_lift": 1594,
+      "elbow_flex": 1521,
+      "wrist_flex": 2396,
+      "wrist_roll": 1504,
+      "gripper": 2104
+    },
+    {
+      "shoulder_pan": 2225,
+      "shoulder_lift": 2044,
+      "elbow_flex": 1971,
+      "wrist_flex": 1946,
+      "wrist_roll": 1054,
+      "gripper": 2554
+    },
+    {
+      "shoulder_pan": 2319,
+      "shoulder_lift": 1632,
+      "elbow_flex": 1699,
+      "wrist_flex": 1496,
+      "wrist_roll": 1087,
+      "gripper": 2555
+    }
+  ]
+}

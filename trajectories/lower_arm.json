@@ -1,0 +1,9 @@
+{
+  "name": "lower_arm_to_table",
+  "description": "从当前姿态平滑放低大臂与末端，避开下限附近的下垂区",
+  "relative": true,
+  "waypoints": [
+    {"shoulder_lift": -180, "wrist_flex": 80},
+    {"shoulder_lift": -360, "elbow_flex": 120, "wrist_flex": 180}
+  ]
+}

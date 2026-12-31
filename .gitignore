@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime locks & generated outputs
+so101.lock
+vla/vla_last_actions.json
+*.log
+pose.json
+
+# Large model weights (download via vla/README.md)
+vla/models/
+*.safetensors
+
+# Camera captures / debug images
+camera_frames/
+*.png
+*.jpg
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

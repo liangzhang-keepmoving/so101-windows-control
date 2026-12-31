@@ -1,0 +1,11 @@
+{
+  "name": "固定演示轨迹：大臂抬升 + 肩部水平摆动 + 夹爪开合",
+  "relative": true,
+  "segment_time_s": 1.5,
+  "waypoints": [
+    {"shoulder_lift": 120, "shoulder_pan": 0, "gripper": 0},
+    {"shoulder_lift": 160, "shoulder_pan": 80, "gripper": 180},
+    {"shoulder_lift": 120, "shoulder_pan": -80, "gripper": 180},
+    {"shoulder_lift": 0, "shoulder_pan": 0, "gripper": 0}
+  ]
+}
